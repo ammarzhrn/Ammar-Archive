@@ -6,12 +6,18 @@ on:
       - main
     paths-ignore:
       - 'dist/**'
-      - '.github/**'
   workflow_dispatch:
+
+permissions:
+  contents: write
 
 jobs:
   export:
     runs-on: ubuntu-latest
+    env:
+      APP_URL: http://127.0.0.1:8000
+      SESSION_DRIVER: file
+      CACHE_STORE: file
     
     steps:
       - name: Checkout code
@@ -31,7 +37,12 @@ jobs:
           cache: 'npm'
       
       - name: Install Composer dependencies
-        run: composer install --no-dev --optimize-autoloader --no-interaction
+        run: composer install --optimize-autoloader --no-interaction
+
+      - name: Prepare Laravel environment
+        run: |
+          cp .env.example .env
+          php artisan key:generate --force
       
       - name: Install NPM dependencies
         run: npm ci
@@ -41,8 +52,20 @@ jobs:
       
       - name: Start Laravel server
         run: |
-          php artisan serve --host=127.0.0.1 --port=8000 > /dev/null 2>&1 &
-          sleep 5
+          php artisan serve --host=127.0.0.1 --port=8000 > /tmp/laravel-server.log 2>&1 &
+          for attempt in {1..30}; do
+            if curl --fail --silent http://127.0.0.1:8000/up > /dev/null; then
+              break
+            fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:8000/ > /dev/null || {
+            cat /tmp/laravel-server.log
+            if [ -f storage/logs/laravel.log ]; then
+              tail -n 100 storage/logs/laravel.log
+            fi
+            exit 1
+          }
       
       - name: Export static site
         run: php artisan export

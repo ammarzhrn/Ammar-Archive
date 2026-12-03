@@ -14,15 +14,27 @@
         <div class="w-full h-[40vh] flex justify-start items-center">
             <div class="w-[70vw] h-full relative">
                 <div class="w-[50%] absolute top-[1.5rem] left-[1.25rem]">
-                    <h1 class="text-white text-[1.29rem] leading-tight text-start">Hello! I’m Ammar — a 17-year-old Software Engineering student with 3 years of experience in web development. I enjoy crafting clean, minimalist, responsive, and user-friendly websites. Beyond coding, I explore photography and video editing to keep my creativity alive.</h1>
+                    <h1 class="text-white text-[1.29rem] leading-tight text-start">Hello! I’m Ammar — a 18-year-old Software Engineering student at Telkom University and Full Stack Engineer with 3 years in web development. After 15 months in ICT and automotive roles, I’m interested in AI-driven digitalization for mining, energy, and oil &amp; gas.</h1>
                 </div>
                 <div class="w-[67.6vw] absolute bottom-[1.5rem] left-[1.25rem] flex items-end justify-between">
                     <div class="w-[30%] grid grid-cols-1 gap-2">
                         <div class="grid grid-cols-1 text-[1.22rem]">
+                            <h1 class="text-white font-semibold text-end">Telkom University</h1>
+                            <div class="flex justify-end items-center gap-2 text-[1.1rem]">
+                                <h1 class="text-white text-end font-normal">
+                                    Aug 2026 - Present
+                                </h1>
+                                <h1 class="text-white">|</h1>
+                                <h1 class="text-white text-end font-thin">
+                                    B.Sc. Informatics
+                                </h1>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 text-[1.22rem]">
                             <h1 class="text-white font-semibold text-end">SMK IDN Boarding School</h1>
                             <div class="flex justify-end items-center gap-2 text-[1.1rem]">
                                 <h1 class="text-white text-end font-normal">
-                                    2023 - Present
+                                    Jul 2023 - Jun 2026
                                 </h1>
                                 <h1 class="text-white">|</h1>
                                 <h1 class="text-white text-end font-thin">
@@ -34,14 +46,26 @@
                     </div>
                     <div class="w-[30%] grid grid-cols-1 gap-2">
                         <div class="grid grid-cols-1 text-[1.22rem]">
-                            <h1 class="text-white font-semibold text-end">PT Media Telekomunikasi Mandiri</h1>
+                            <h1 class="text-white font-semibold text-end">PT Indonesia Tekno Kreatif</h1>
                             <div class="flex justify-end items-center gap-2 text-[1.1rem]">
                                 <h1 class="text-white text-end font-normal">
-                                    2025 - Present
+                                    Jan '26 - Jul '26
                                 </h1>
                                 <h1 class="text-white">|</h1>
                                 <h1 class="text-white text-end font-thin">
-                                    Intern Full-Stack Engineer
+                                    Full-Stack Intern
+                                </h1>
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 text-[1.22rem]">
+                            <h1 class="text-white font-semibold text-end">PT Media Telekomunikasi Mandiri</h1>
+                            <div class="flex justify-end items-center gap-2 text-[1.1rem]">
+                                <h1 class="text-white text-end font-normal">
+                                    May '25 - Jan '26
+                                </h1>
+                                <h1 class="text-white">|</h1>
+                                <h1 class="text-white text-end font-thin">
+                                    Full-Stack Intern
                                 </h1>
                             </div>
                         </div>

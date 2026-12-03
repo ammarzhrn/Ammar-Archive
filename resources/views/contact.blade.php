@@ -18,38 +18,6 @@
                 <a href="" class="text-center text-white font-thin text-lg hover:underline">github</a>
                 <a href="" class="text-center text-white font-thin text-lg hover:underline">unsplash</a>
             </div>
-            <div class="w-full grid grid-cols-1 gap-3">
-                <btn class="text-center text-white font-normal text-lg">contact me</btn>
-                <form class="w-full space-y-3">
-                    <!-- Name -->
-                    <input 
-                      type="text" 
-                      placeholder="name" 
-                      class="w-full bg-black text-[1.2rem] text-thin text-white placeholder-neutral-300 border-[0.06rem] border-neutral-600 focus:border-white focus:outline-none px-2 py-1"
-                    />
-                
-                    <!-- Email -->
-                    <input 
-                      type="email" 
-                      placeholder="email" 
-                      class="w-full bg-black text-[1.2rem] text-thin text-white placeholder-neutral-300 border-[0.06rem] border-neutral-600 focus:border-white focus:outline-none px-2 py-1"
-                    />
-                
-                    <!-- Message -->
-                    <textarea 
-                      placeholder="message" 
-                      rows="6"
-                      class="w-full max-h-[20vh] bg-black text-[1.2rem] text-thin text-white placeholder-neutral-300 border-[0.06rem] border-neutral-600 focus:border-white focus:outline-none px-2 py-1"
-                    ></textarea>
-                
-                    <!-- Submit -->
-                    <input 
-                      type="submit" 
-                      value="[ send ]" 
-                      class="w-full bg-black text-[1.2rem] text-thin text-white text-center hover:underline transition "
-                    />
-                  </form>
-            </div>
         </div>
     </div>
 
